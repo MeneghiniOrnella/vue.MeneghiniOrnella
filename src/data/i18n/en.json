@@ -9,7 +9,7 @@
   "contactBtn": "Contact",
   "about": {
     "h": "About",
-    "p1": "Full Stack Developer con 4+ años de experiencia desarrollando aplicaciones web con Vue.js, Node.js, PHP/WordPress y .NET sobre AWS y Azure DevOps. Trabajo en plataformas internas de comunicaciones y notificaciones para empleados, con arquitecturas serverless, equipos Scrum, Git, CI/CD, pruebas automatizadas con Jest y Vitest y documentación técnica. Uso herramientas de desarrollo asistido por IA (GitHub Copilot, Claude) a diario. Licenciada en Comercio Internacional y Técnica en Programación. Busco proyectos con más complejidad técnica y mayor responsabilidad."
+    "p1": "Full Stack Developer with 4+ years of experience developing web applications using Vue.js, Node.js, PHP/WordPress, and .NET, deployed on AWS and Azure DevOps. I work on internal communication and notification platforms for employees, utilizing serverless architectures, Scrum methodologies, Git, CI/CD pipelines, automated testing (Jest and Vitest), and technical documentation. I use AI-assisted development tools (GitHub Copilot, Claude) on a daily basis. I hold a degree in International Trade and a technical qualification in Programming. I am seeking projects with greater technical complexity and increased responsibility."
   },
   "siteBtn": "Site",
   "hTools": "Skills",
