@@ -9,8 +9,7 @@
   "contactBtn": "Contact",
   "about": {
     "h": "About",
-    "p1": "I am a programming technician. At the same time, I am learning various programming languages ​​and gaining knowledge about the world of technology.",
-    "p2": "My goal is to become as well-rounded a professional programmer as possible. For this reason, I am constantly seeking out courses, videos, and supplementary materials to support my ongoing professional growth. If you would like to learn more about me or need further information, please feel free to reach out. I am open to taking on new professional challenges."
+    "p1": "Full Stack Developer con 4+ años de experiencia desarrollando aplicaciones web con Vue.js, Node.js, PHP/WordPress y .NET sobre AWS y Azure DevOps. Trabajo en plataformas internas de comunicaciones y notificaciones para empleados, con arquitecturas serverless, equipos Scrum, Git, CI/CD, pruebas automatizadas con Jest y Vitest y documentación técnica. Uso herramientas de desarrollo asistido por IA (GitHub Copilot, Claude) a diario. Licenciada en Comercio Internacional y Técnica en Programación. Busco proyectos con más complejidad técnica y mayor responsabilidad."
   },
   "siteBtn": "Site",
   "hTools": "Skills",

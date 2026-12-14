@@ -4,7 +4,6 @@
       <h3>{{ $t("about.h") }}</h3>
       <div>
         <p>{{ $t("about.p1") }}</p>
-        <p>{{ $t("about.p2") }}</p>
       </div>
     </div>
   </section>
