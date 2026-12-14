@@ -14,13 +14,6 @@
             </div>
         </div>
     </section>
-    <!-- 
-    https://codepen.io/Abobakr/pen/NRRNbZ
-    https://codepen.io/davidkpiano/pen/ZpRXGj
-    https://anuraghazra.dev
-    https://www.cassie.codes
-    https://codepen.io/smashingmag/pen/MWGJNaw
--->
 </template>
 
 <script setup>

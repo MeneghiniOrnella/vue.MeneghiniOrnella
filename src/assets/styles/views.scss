@@ -11,6 +11,7 @@
         text-decoration: none;
         border: none;
         width: 20rem;
+        max-width: 100%;
     }
 }
 
@@ -103,10 +104,3 @@
         -webkit-animation: rotate-tool 2s linear 0.5s 4 normal forwards running;
     }
 }
-
-/* [data-theme="dark"] {
-    .tool-img {
-        background: #626262;
-        border-radius: 50px;
-    }
-} */

@@ -26,4 +26,10 @@ onMounted(() => {
       <TresMeshStandardMaterial color="yellow" />
     </TresMesh>
   </TresCanvas>
+<!--
+    https://codepen.io/davidkpiano/pen/ZpRXGj
+    https://anuraghazra.dev
+    https://www.cassie.codes
+    https://codepen.io/smashingmag/pen/MWGJNaw
+-->
 </template>

@@ -1,67 +1,236 @@
 [
   {
-    "title": "Javascript",
+    "title": "JavaScript",
     "img": "icons8-javascript.svg",
-    "category": "language"
-  },
-  {
-    "title": "React.Js",
-    "img": "icons8-react.svg",
-    "category": "tool"
-  },
-  {
-    "title": "Vue.Js",
-    "img": "icons8-vue-js.svg",
-    "category": "tool"
-  },
-  {
-    "title": "AWS",
-    "img": "wikipedia-aws.svg",
-    "category": "tool"
-  },
-  {
-    "title": "MySQL",
-    "img": "icons8-my-sql.svg",
-    "category": "database"
-  },
-  {
-    "title": "Wordpress",
-    "img": "icons8-wordpress.svg",
-    "category": "tool"
-  },
-  {
-    "title": "PHP",
-    "img": "icons8-php.svg",
-    "category": "language"
-  },
-  {
-    "title": "Tailwind CSS",
-    "img": "icons8-tailwind-css.svg",
-    "category": "tool"
-  },
-  {
-    "title": "SASS",
-    "img": "icons8-sass.svg",
-    "category": "tool"
-  },
-  {
-    "title": "Bootstrap",
-    "img": "icons8-bootstrap.svg",
-    "category": "tool"
-  },
-  {
-    "title": "Python",
-    "img": "icons8-python.svg",
-    "category": "language"
+    "category": "language",
+    "default": true
   },
   {
     "title": "HTML",
     "img": "icons8-html-5.svg",
-    "category": "language"
+    "category": "language",
+    "default": true
   },
   {
     "title": "CSS",
     "img": "icons8-css3.svg",
-    "category": "language"
+    "category": "language",
+    "default": true
+  },
+  {
+    "title": "SASS",
+    "img": "icons8-sass.svg",
+    "category": "language",
+    "default": true
+  },
+  {
+    "title": "PHP",
+    "img": "icons8-php.svg",
+    "category": "language",
+    "default": true
+  },
+  {
+    "title": "Python",
+    "img": "icons8-python.svg",
+    "category": "language",
+    "default": true
+  },
+  {
+    "title": "C#",
+    "img": null,
+    "category": "language",
+    "default": false
+  },
+  {
+    "title": "JSON",
+    "img": null,
+    "category": "other",
+    "default": false
+  },
+  {
+    "title": "Vue.js",
+    "img": "icons8-vue-js.svg",
+    "category": "framework",
+    "default": true
+  },
+  {
+    "title": "Tailwind CSS",
+    "img": "icons8-tailwind-css.svg",
+    "category": "framework",
+    "default": true
+  },
+  {
+    "title": "Bootstrap",
+    "img": "icons8-bootstrap.svg",
+    "category": "framework",
+    "default": true
+  },
+  {
+    "title": "ASP.NET (C#)",
+    "img": null,
+    "category": "framework",
+    "default": false
+  },
+  {
+    "title": "ASP.NET Core",
+    "img": null,
+    "category": "framework",
+    "default": false
+  },
+  {
+    "title": "React",
+    "img": "icons8-react.svg",
+    "category": "library",
+    "default": true
+  },
+  {
+    "title": "MySQL",
+    "img": "icons8-my-sql.svg",
+    "category": "database",
+    "default": true
+  },
+  {
+    "title": "Node.js",
+    "img": "icons8-nodejs.svg",
+    "category": "platform",
+    "default": true
+  },
+  {
+    "title": "WordPress",
+    "img": "icons8-wordpress.svg",
+    "category": "platform",
+    "default": true
+  },
+  {
+    "title": "AWS",
+    "img": "wikipedia-aws.svg",
+    "category": "platform",
+    "default": true
+  },
+  {
+    "title": "Microsoft Azure DevOps",
+    "img": null,
+    "category": "platform",
+    "default": false
+  },
+  {
+    "title": "Microsoft Power Apps",
+    "img": null,
+    "category": "platform",
+    "default": false
+  },
+  {
+    "title": "Microsoft Power Automate",
+    "img": null,
+    "category": "platform",
+    "default": false
+  },
+  {
+    "title": "Git",
+    "img": null,
+    "category": "tool",
+    "default": true
+  },
+  {
+    "title": "GitHub",
+    "img": null,
+    "category": "tool",
+    "default": true
+  },
+  {
+    "title": "Visual Studio Code",
+    "img": null,
+    "category": "tool",
+    "default": false
+  },
+  {
+    "title": "Microsoft Visual Studio",
+    "img": null,
+    "category": "tool",
+    "default": false
+  },
+  {
+    "title": "MySQL Workbench",
+    "img": null,
+    "category": "tool",
+    "default": false
+  },
+  {
+    "title": "Figma",
+    "img": null,
+    "category": "tool",
+    "default": false
+  },
+  {
+    "title": "Machine Learning",
+    "img": null,
+    "category": "ai",
+    "default": false
+  },
+  {
+    "title": "AI Agents & Workflow Integration",
+    "img": null,
+    "category": "ai",
+    "default": false
+  },
+  {
+    "title": "GitHub Copilot",
+    "img": null,
+    "category": "ai",
+    "default": false
+  },
+  {
+    "title": "Anthropic Claude AI",
+    "img": null,
+    "category": "ai",
+    "default": false
+  },
+  {
+    "title": "Anthropic Claude Code",
+    "img": null,
+    "category": "ai",
+    "default": false
+  },
+  {
+    "title": "Software Engineering",
+    "img": null,
+    "category": "other",
+    "default": false
+  },
+  {
+    "title": "Software Debugging",
+    "img": null,
+    "category": "other",
+    "default": false
+  },
+  {
+    "title": "Configuration & Release Management",
+    "img": null,
+    "category": "other",
+    "default": false
+  },
+  {
+    "title": "Web Standards",
+    "img": null,
+    "category": "other",
+    "default": false
+  },
+  {
+    "title": "Accessibility",
+    "img": null,
+    "category": "other",
+    "default": false
+  },
+  {
+    "title": "UX",
+    "img": null,
+    "category": "other",
+    "default": false
+  },
+  {
+    "title": "Technical Documentation",
+    "img": null,
+    "category": "other",
+    "default": false
   }
 ]

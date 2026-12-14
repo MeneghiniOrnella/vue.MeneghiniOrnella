@@ -1,9 +1,23 @@
 <template>
-	<nav class="nav">
-		<router-link v-for="route in routes" :key="route.to" :to="route.to" class="nav-item">
-			{{ t(route.name) }}
-		</router-link>
-		<div class="btns-group">
+	<nav class="nav" :class="{ 'is-open': isMenuOpen }" :aria-label="t('navLabel')">
+		<button
+			ref="toggleBtn"
+			type="button"
+			class="nav-toggle"
+			:aria-expanded="isMenuOpen"
+			aria-controls="nav-menu"
+			:aria-label="isMenuOpen ? t('navClose') : t('navOpen')"
+			@click="toggleMenu">
+			<span class="nav-toggle__bar" aria-hidden="true"></span>
+			<span class="nav-toggle__bar" aria-hidden="true"></span>
+			<span class="nav-toggle__bar" aria-hidden="true"></span>
+		</button>
+		<div id="nav-menu" class="nav-menu">
+			<router-link v-for="route in routes" :key="route.name" :to="route.to" class="nav-item" @click="closeMenu">
+				{{ t(route.name) }}
+			</router-link>
+		</div>
+		<div class="btns-group nav-actions">
 			<button class="nav-action" @click="toggleLanguage">
 				{{ locale === 'en' ? 'ES' : 'EN' }}
 			</button>
@@ -15,8 +29,8 @@
 </template>
 
 <script setup>
-import { ref, onMounted, onBeforeUnmount } from 'vue'
-import { onBeforeRouteUpdate } from 'vue-router'
+import { ref, watch, onMounted, onBeforeUnmount } from 'vue'
+import { useRoute } from 'vue-router'
 import { useI18n } from 'vue-i18n'
 import { navigation } from '@/config/navigation'
 
@@ -34,6 +48,16 @@ const toggleMenu = () => {
 
 const closeMenu = () => {
 	isMenuOpen.value = false
+}
+
+const toggleBtn = ref(null)
+
+// Escape cierra el menú y devuelve el foco al botón
+const handleKeydown = (event) => {
+	if (event.key === 'Escape' && isMenuOpen.value) {
+		closeMenu()
+		toggleBtn.value?.focus()
+	}
 }
 
 const toggleLanguage = () => {
@@ -74,13 +98,14 @@ const handleScroll = () => {
 
 onMounted(() => {
 	window.addEventListener('scroll', handleScroll)
+	window.addEventListener('keydown', handleKeydown)
 })
 
 onBeforeUnmount(() => {
 	window.removeEventListener('scroll', handleScroll)
+	window.removeEventListener('keydown', handleKeydown)
 })
 
-onBeforeRouteUpdate(() => {
-	closeMenu()
-})
+const currentRoute = useRoute()
+watch(() => currentRoute.fullPath, closeMenu)
 </script>

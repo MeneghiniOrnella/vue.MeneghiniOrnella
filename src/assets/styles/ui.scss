@@ -4,6 +4,8 @@
 .btns-group {
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
     gap: 0.6rem;
 
     a {
@@ -42,6 +44,10 @@
 }
 
 /* TEMPLATECARDGROUPS */
+:root {
+    --card-gap: 1.2rem;
+}
+
 .cards-group {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(clamp(15em, 50vw, 25em), 1fr));
@@ -56,14 +62,235 @@
         box-shadow: 4px 2px 10px var(--light-grey);
         border: 1px solid var(--color-border);
         padding: 1.5em 2em;
+
+        &,
+        main {
+            display: flex;
+            flex-direction: column;
+            gap: var(--card-gap);
+        }
+
+        .btns-group {
+            margin-top: var(--space-xs);
+        }
+
+        .period:empty {
+            display: none;
+        }
     }
 }
 
-.tools-group {
-    display: flex;
-    flex-wrap: wrap;
+/* TOOLS / SKILLS */
+.tools {
+    max-width: 110rem;
+    margin: 0 auto;
+    padding-inline: clamp(1.6rem, 5vw, 3.2rem);
+}
+
+.tools-subtitle {
+    color: var(--color-text-muted);
+    font-size: 1.05rem;
+    margin: -0.4em 0 var(--space-lg);
+}
+
+.tools-marquee {
+    --marquee-gap: clamp(2.4rem, 5vw, 4.8rem);
+    position: relative;
+    margin-bottom: var(--space-xl);
+
+    &__viewport {
+        overflow: hidden;
+        -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+        mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    }
+
+    &__track {
+        display: flex;
+        width: max-content;
+        animation: tools-marquee 40s linear infinite;
+    }
+
+    &:hover &__track,
+    &:focus-within &__track,
+    &.is-paused &__track {
+        animation-play-state: paused;
+    }
+
+    &__list {
+        display: flex;
+        gap: var(--marquee-gap);
+        padding-right: var(--marquee-gap);
+        list-style: none;
+    }
+
+    &__item {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: var(--space-xs);
+        padding-block: var(--space-sm);
+
+        img {
+            width: 4.8rem;
+            height: 4.8rem;
+            object-fit: contain;
+        }
+    }
+
+    &__name {
+        font-size: 0.85rem;
+        color: var(--color-text-muted);
+        white-space: nowrap;
+    }
+
+    &__toggle {
+        margin-top: var(--space-sm);
+        padding: 0.4rem 1.2rem;
+        font: inherit;
+        font-size: 0.85rem;
+        color: var(--color-text-muted);
+        background: transparent;
+        border: 1px solid var(--color-border);
+        border-radius: 8px;
+        cursor: pointer;
+
+        &:hover {
+            color: var(--color-text);
+            border-color: var(--color-text-muted);
+        }
+
+        &:focus-visible {
+            outline: 2px solid var(--color-primary);
+            outline-offset: 2px;
+        }
+    }
+}
+
+@keyframes tools-marquee {
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.tools-expand {
+    display: inline-flex;
+    align-items: center;
     gap: 0.6rem;
-    justify-content: center;
+    padding: 0.8rem 1.6rem;
+    font: inherit;
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--color-primary);
+    background: transparent;
+    border: 1px solid color-mix(in srgb, var(--color-primary) 45%, var(--color-border));
+    border-radius: 999px;
+    cursor: pointer;
+
+    &:hover {
+        background: color-mix(in srgb, var(--color-primary) 8%, transparent);
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--color-primary);
+        outline-offset: 2px;
+    }
+
+    &__icon {
+        transition: transform 0.3s ease;
+    }
+
+    &[aria-expanded="true"] &__icon {
+        transform: rotate(180deg);
+    }
+}
+
+.tools-panel {
+    display: grid;
+    grid-template-rows: 0fr;
+    transition: grid-template-rows 0.4s ease;
+    text-align: left;
+
+    &.is-expanded {
+        grid-template-rows: 1fr;
+    }
+
+    &__inner {
+        /* flex-wrap + grow: las tarjetas de la última fila se estiran y no quedan huecos */
+        display: flex;
+        flex-wrap: wrap;
+        align-items: stretch;
+        gap: var(--space-md);
+        overflow: hidden;
+        min-height: 0;
+        /* deja lugar para que no se corte la sombra de las tarjetas */
+        padding: var(--space-lg) 0.4rem 0.8rem;
+    }
+}
+
+.tools-row {
+    flex: 1 1 28rem;
+    display: flex;
+    flex-direction: column;
+    gap: var(--card-gap);
+    padding: var(--space-md);
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    box-shadow: var(--shadow-sm);
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.35s ease, transform 0.35s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+
+    .is-expanded & {
+        opacity: 1;
+        transform: none;
+        transition-delay: calc(0.1s + var(--i, 0) * 60ms), calc(0.1s + var(--i, 0) * 60ms), 0s, 0s;
+    }
+
+    &:hover {
+        border-color: color-mix(in srgb, var(--color-primary) 30%, var(--color-border));
+        box-shadow: var(--shadow-md);
+    }
+
+    /* reutiliza las pills de proyectos (.skills / .skill) */
+    &__list {
+        list-style: none;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tools-marquee {
+        &__viewport {
+            -webkit-mask-image: none;
+            mask-image: none;
+        }
+
+        &__track {
+            width: auto;
+            justify-content: center;
+            animation: none;
+        }
+
+        &__list {
+            flex-wrap: wrap;
+            justify-content: center;
+            padding-right: 0;
+
+            &[aria-hidden="true"] {
+                display: none;
+            }
+        }
+
+        &__toggle {
+            display: none;
+        }
+    }
+
+    .tools-panel,
+    .tools-row,
+    .tools-expand__icon {
+        transition: none !important;
+    }
 }
 
 /* LOADER */
@@ -324,13 +551,13 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0.5rem;
-    margin: 2rem 0;
 
     .skill {
-        padding: 0.2rem 0.6rem;
+        padding: 0.35rem 0.9rem;
         border-radius: 999px;
         color: var(--color-text-secondary);
-        font-size: 0.8rem;
+        font-size: 0.95rem;
+        line-height: 1.4;
     }
 }
 
