@@ -36,12 +36,6 @@
     "default": true
   },
   {
-    "title": "C#",
-    "img": null,
-    "category": "language",
-    "default": false
-  },
-  {
     "title": "JSON",
     "img": null,
     "category": "other",
@@ -64,18 +58,6 @@
     "img": "icons8-bootstrap.svg",
     "category": "framework",
     "default": true
-  },
-  {
-    "title": "ASP.NET (C#)",
-    "img": null,
-    "category": "framework",
-    "default": false
-  },
-  {
-    "title": "ASP.NET Core",
-    "img": null,
-    "category": "framework",
-    "default": false
   },
   {
     "title": "React",
