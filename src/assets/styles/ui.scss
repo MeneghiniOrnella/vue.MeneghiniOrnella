@@ -110,8 +110,8 @@
         animation: tools-marquee 40s linear infinite;
     }
 
-    &:hover &__track,
-    &:focus-within &__track,
+    /* hover solo sobre los logos: si incluyera el botón, "Reanudar" no tendría efecto */
+    &__viewport:hover &__track,
     &.is-paused &__track {
         animation-play-state: paused;
     }
