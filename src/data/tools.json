@@ -36,12 +36,6 @@
     "default": true
   },
   {
-    "title": "JSON",
-    "img": null,
-    "category": "other",
-    "default": false
-  },
-  {
     "title": "Vue.js",
     "img": "icons8-vue-js.svg",
     "category": "framework",
@@ -96,13 +90,7 @@
     "default": false
   },
   {
-    "title": "Microsoft Power Apps",
-    "img": null,
-    "category": "platform",
-    "default": false
-  },
-  {
-    "title": "Microsoft Power Automate",
+    "title": "Microsoft Power Platform",
     "img": null,
     "category": "platform",
     "default": false
@@ -132,12 +120,6 @@
     "default": false
   },
   {
-    "title": "MySQL Workbench",
-    "img": null,
-    "category": "tool",
-    "default": false
-  },
-  {
     "title": "Figma",
     "img": null,
     "category": "tool",
@@ -162,25 +144,13 @@
     "default": false
   },
   {
-    "title": "Anthropic Claude AI",
-    "img": null,
-    "category": "ai",
-    "default": false
-  },
-  {
-    "title": "Anthropic Claude Code",
+    "title": "Claude Code",
     "img": null,
     "category": "ai",
     "default": false
   },
   {
     "title": "Software Engineering",
-    "img": null,
-    "category": "other",
-    "default": false
-  },
-  {
-    "title": "Software Debugging",
     "img": null,
     "category": "other",
     "default": false
